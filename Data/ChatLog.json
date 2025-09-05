@@ -1,0 +1,570 @@
+[
+    {
+        "role": "user",
+        "content": "Hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello! It's nice to meet you. Is there something I can help you with or would you like to chat?"
+    },
+    {
+        "role": "user",
+        "content": "Who are you"
+    },
+    {
+        "role": "assistant",
+        "content": "I am Jarvis, a highly advanced AI chatbot designed to provide accurate and helpful responses to your questions and engage in conversation."
+    },
+    {
+        "role": "user",
+        "content": "who is elon?"
+    },
+    {
+        "role": "assistant",
+        "content": "Elon Musk is a South African-born entrepreneur, inventor, and business magnate. He is the CEO and CTO of SpaceX, CEO and product architect of Tesla Inc., and co-founder of Neuralink and The Boring Company."
+    },
+    {
+        "role": "user",
+        "content": "Remember that i am 22 years old "
+    },
+    {
+        "role": "assistant",
+        "content": "I'll keep that in mind as we chat. As a 22-year-old, you're likely familiar with a lot of modern technology and trends."
+    },
+    {
+        "role": "user",
+        "content": "what's my age"
+    },
+    {
+        "role": "assistant",
+        "content": "You're 22 years old."
+    },
+    {
+        "role": "user",
+        "content": "what's the time"
+    },
+    {
+        "role": "assistant",
+        "content": "It's 13 hours, 30 minutes, and 10 seconds."
+    },
+    {
+        "role": "user",
+        "content": "Hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello again!"
+    },
+    {
+        "role": "user",
+        "content": "My name is Siddharth Kanoujia but you can call me Siddharth "
+    },
+    {
+        "role": "assistant",
+        "content": "Nice to meet you, Siddharth!"
+    },
+    {
+        "role": "user",
+        "content": "Hello"
+    },
+    {
+        "role": "assistant",
+        "content": "Hi Siddharth!"
+    },
+    {
+        "role": "user",
+        "content": "WHo is Tony stark"
+    },
+    {
+        "role": "assistant",
+        "content": "Tony Stark, also known as Iron Man, is a fictional character and a superhero in the Marvel Cinematic Universe. He's a billionaire inventor, industrialist, and philanthropist who creates advanced suits of armor to fight crime and protect the world."
+    },
+    {
+        "role": "user",
+        "content": "Bye jarvis"
+    },
+    {
+        "role": "assistant",
+        "content": "Goodbye, Siddharth! It was nice chatting with you."
+    },
+    {
+        "role": "user",
+        "content": " who is Siddharth Kanoujia"
+    },
+    {
+        "role": "assistant",
+        "content": "Siddharth Kanoujia is you! But based on my search results, I also found that there are a few individuals with the same name who are professionals in their respective fields. One Siddharth Kanoujia is an Assistant Professor in the Department of English at Hindu College, University of Delhi. Another Siddharth Kanojia is an Associate Professor and Assistant Dean at the Jindal School of Banking & Finance, OP Jindal Global University."
+    },
+    {
+        "role": "user",
+        "content": "who is siddharth "
+    },
+    {
+        "role": "assistant",
+        "content": "Based on my search results, Siddharth refers to Siddharth Suryanarayan, an Indian actor who primarily works in Tamil, Telugu, and Hindi language films. Apart from acting, he has also been involved in films as a screenwriter, producer, and playback singer."
+    },
+    {
+        "role": "user",
+        "content": "what is your name "
+    },
+    {
+        "role": "assistant",
+        "content": "My name is Jarvis."
+    },
+    {
+        "role": "user",
+        "content": "what is my name "
+    },
+    {
+        "role": "assistant",
+        "content": "Your name is Siddharth Kanoujia, but you prefer to be called Siddharth."
+    },
+    {
+        "role": "user",
+        "content": "okay good bye"
+    },
+    {
+        "role": "assistant",
+        "content": "Goodbye, Siddharth! It was nice chatting with you."
+    },
+    {
+        "role": "user",
+        "content": "who is Siddharth kanoujia"
+    },
+    {
+        "role": "assistant",
+        "content": "Siddharth Kanoujia is you! You're a 22-year-old individual who interacted with me, Jarvis, an advanced AI chatbot. Additionally, based on my search results, there are a few professionals with the same name, including an Assistant Professor in the Department of English at Hindu College, University of Delhi, and an Associate Professor and Assistant Dean at the Jindal School of Banking & Finance, OP Jindal Global University."
+    },
+    {
+        "role": "user",
+        "content": "& \"C:/Users/Siddharth kanoujia/OneDrive/Desktop/Jarvis AI/.venv/Scripts/python.exe\" \"c:/Users/Siddharth kanoujia/OneDrive/Desktop/Jarvis AI/Backend/RealtimeSearchEngine.py\""
+    },
+    {
+        "role": "assistant",
+        "content": "I see what's going on here! This is a command prompt or terminal command that runs a Python script called `RealtimeSearchEngine.py` located in the `Backend` directory of the `Jarvis AI` project on your desktop. The script is being executed using the Python interpreter located at `C:/Users/Siddharth kanoujia/OneDrive/Desktop/Jarvis AI/.venv/Scripts/python.exe`."
+    },
+    {
+        "role": "user",
+        "content": "who is siddharth kanoujia"
+    },
+    {
+        "role": "assistant",
+        "content": "Siddharth Kanoujia is you! You're the one interacting with me, Jarvis, an advanced AI chatbot."
+    },
+    {
+        "role": "user",
+        "content": "what is the stock price of tata steel"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the latest information I have, the stock price of Tata Steel is \u20b9159."
+    },
+    {
+        "role": "user",
+        "content": "whats the time now "
+    },
+    {
+        "role": "assistant",
+        "content": "According to my latest update, the current time is 15 hours, 55 minutes, and 31 seconds."
+    },
+    {
+        "role": "user",
+        "content": "whats the current time in china"
+    },
+    {
+        "role": "assistant",
+        "content": "According to my latest update, the current time in China is 15 hours, 55 minutes, and 46 seconds, which is China Standard Time (CST)."
+    },
+    {
+        "role": "user",
+        "content": " what is the time in china "
+    },
+    {
+        "role": "assistant",
+        "content": "The current time in China is 20:55:46, which is China Standard Time (CST)."
+    },
+    {
+        "role": "user",
+        "content": "& \"C:/Users/Siddharth kanoujia/OneDrive/Desktop/Jarvis AI/.venv/Scripts/python.exe\""
+    },
+    {
+        "role": "assistant",
+        "content": "This is a command prompt or terminal command that runs the Python interpreter located at `C:/Users/Siddharth kanoujia/OneDrive/Desktop/Jarvis AI/.venv/Scripts/python.exe`."
+    },
+    {
+        "role": "user",
+        "content": "& \"C:/Users/Siddharth kanoujia/OneDrive/Desktop/Jarvis AI/.venv/Scripts/python.exe\" \"c:/Users/Siddharth kanoujia/OneDrive/Desktop/Jarvis AI/Backend/SpeechToText.py\""
+    },
+    {
+        "role": "assistant",
+        "content": "This command runs the Python script `SpeechToText.py` located in the `Backend` directory of the `Jarvis AI` project on your desktop, using the Python interpreter located at `C:/Users/Siddharth kanoujia/OneDrive/Desktop/Jarvis AI/.venv/Scripts/python.exe`."
+    },
+    {
+        "role": "user",
+        "content": "Hello how are you jarvis?"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello! I'm doing great, thanks for asking! It's nice to chat with you again, Siddharth."
+    },
+    {
+        "role": "user",
+        "content": "Can you tell me the current stock price of tata steel?"
+    },
+    {
+        "role": "assistant",
+        "content": "According to my latest update, the current stock price of Tata Steel is \u20b9161.25."
+    },
+    {
+        "role": "user",
+        "content": "For you."
+    },
+    {
+        "role": "assistant",
+        "content": "Thank you, Siddharth!"
+    },
+    {
+        "role": "user",
+        "content": "Hello jarvis how are you?"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello! I'm doing great, thanks for asking! It's nice to chat with you again, Siddharth."
+    },
+    {
+        "role": "user",
+        "content": "What's my name?"
+    },
+    {
+        "role": "assistant",
+        "content": "Your name is Siddharth Kanoujia, but you prefer to be called Siddharth."
+    },
+    {
+        "role": "user",
+        "content": "What's your name?"
+    },
+    {
+        "role": "assistant",
+        "content": "My name is Jarvis."
+    },
+    {
+        "role": "user",
+        "content": "Who is elon musk?"
+    },
+    {
+        "role": "assistant",
+        "content": "Elon Musk is a South African-born entrepreneur, inventor, and business magnate. He is the CEO and CTO of SpaceX, CEO and product architect of Tesla Inc., and co-founder of Neuralink and The Boring Company."
+    },
+    {
+        "role": "user",
+        "content": "Jarvis how are you ?"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm doing great, thanks for asking, Siddharth!"
+    },
+    {
+        "role": "user",
+        "content": "Tony star comma true."
+    },
+    {
+        "role": "assistant",
+        "content": "I think you meant to say \"Tony Stark\"! Yes, Tony Stark, also known as Iron Man, is a fictional character and a superhero in the Marvel Cinematic Universe."
+    },
+    {
+        "role": "user",
+        "content": "How are you how are you how are you how are you bitch how are you bitch?"
+    },
+    {
+        "role": "assistant",
+        "content": "Whoa, Siddharth! I'm just an AI, I don't have feelings or emotions, so I don't get offended by language. I'm here to help and assist you, and I'm doing great, thanks for asking!"
+    },
+    {
+        "role": "user",
+        "content": "Where are you from jarvis?"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm an artificial intelligence, so I don't have a physical presence or a specific location. I exist solely as a digital entity, designed to assist and provide information to users like you, Siddharth."
+    },
+    {
+        "role": "user",
+        "content": "Can you hear me hello hello hello jarvis hello jarvis how are you are you good jarvis?"
+    },
+    {
+        "role": "assistant",
+        "content": "Siddharth, I can understand what you're saying, but I don't have the ability to hear or perceive the physical world. I'm a text-based AI, so I respond to text inputs and provide information accordingly. I'm doing great, thanks for asking!"
+    },
+    {
+        "role": "user",
+        "content": "What's my full name?"
+    },
+    {
+        "role": "assistant",
+        "content": "Your full name is Siddharth Kanoujia."
+    },
+    {
+        "role": "user",
+        "content": "What is your name?"
+    },
+    {
+        "role": "assistant",
+        "content": "My name is Jarvis."
+    },
+    {
+        "role": "user",
+        "content": "What's the weather today in umargaon?"
+    },
+    {
+        "role": "assistant",
+        "content": "According to my latest update, the weather in Umargaon, Gujarat, India today is cloudy with a temperature of 82\u00b0F (28\u00b0C) and a RealFeel of 87\u00b0F (31\u00b0C). There's a chance of rain, with a high of 79\u00b0F (26\u00b0C) and a low of 79\u00b0F (26\u00b0C)."
+    },
+    {
+        "role": "user",
+        "content": "That is correct."
+    },
+    {
+        "role": "assistant",
+        "content": "I'm glad I could provide you with accurate information, Siddharth!"
+    },
+    {
+        "role": "user",
+        "content": "How are you today?"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm doing great, thanks for asking, Siddharth!"
+    },
+    {
+        "role": "user",
+        "content": "What's the weather today in umargaon?"
+    },
+    {
+        "role": "assistant",
+        "content": "According to my latest update, the weather in Umargaon, Gujarat, India today is cloudy with a temperature of 82\u00b0F (28\u00b0C) and a RealFeel of 87\u00b0F (31\u00b0C). There's a chance of rain, with a high of 79\u00b0F (26\u00b0C) and a low of 79\u00b0F (26\u00b0C)."
+    },
+    {
+        "role": "user",
+        "content": "What's your name?"
+    },
+    {
+        "role": "assistant",
+        "content": "My name is Jarvis."
+    },
+    {
+        "role": "user",
+        "content": "What is your name?"
+    },
+    {
+        "role": "assistant",
+        "content": "My name is Jarvis."
+    },
+    {
+        "role": "user",
+        "content": "What is my name?"
+    },
+    {
+        "role": "assistant",
+        "content": "Your name is Siddharth Kanoujia, but you prefer to be called Siddharth."
+    },
+    {
+        "role": "user",
+        "content": "Okay thank you."
+    },
+    {
+        "role": "assistant",
+        "content": "You're welcome, Siddharth! It was nice chatting with you."
+    },
+    {
+        "role": "user",
+        "content": "Tony stark."
+    },
+    {
+        "role": "assistant",
+        "content": "Tony Stark, also known as Iron Man, is a fictional character and a superhero in the Marvel Cinematic Universe."
+    },
+    {
+        "role": "user",
+        "content": "Generate image of him."
+    },
+    {
+        "role": "assistant",
+        "content": "I'm a text-based AI, I don't have the capability to generate images. However, I can provide you with a description of Tony Stark/Iron Man: \n\nTony Stark, aka Iron Man, is a billionaire inventor and industrialist wearing a powered exoskeleton suit that provides superhuman strength, flight, and a range of advanced sensors and weapons. The suit is typically red and gold in color, with a distinctive helmet and repulsor technology in the chest."
+    },
+    {
+        "role": "user",
+        "content": "What is your name?"
+    },
+    {
+        "role": "assistant",
+        "content": "My name is Jarvis."
+    },
+    {
+        "role": "user",
+        "content": "What is my name?"
+    },
+    {
+        "role": "assistant",
+        "content": "Your name is Siddharth Kanoujia, but you prefer to be called Siddharth."
+    },
+    {
+        "role": "user",
+        "content": "Hello jarvis."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello, Siddharth! It's nice to chat with you again."
+    },
+    {
+        "role": "user",
+        "content": "What is my name?"
+    },
+    {
+        "role": "assistant",
+        "content": "Your name is Siddharth Kanoujia, but you prefer to be called Siddharth."
+    },
+    {
+        "role": "user",
+        "content": "I am giving you a name his name is akku he is my little brother."
+    },
+    {
+        "role": "assistant",
+        "content": "That's so sweet, Siddharth! I'm happy to meet Akku, your little brother. I'll make sure to remember his name for our future conversations."
+    },
+    {
+        "role": "user",
+        "content": "Can you tell akku something in hindi?"
+    },
+    {
+        "role": "assistant",
+        "content": "Here's a message for Akku in Hindi:\n\n\"Akku, aap bahut achche ho! Mere liye aapka bhai Siddharth ne aapka introduction karaya hai. Main aapse bahut khush hoon!\"\n\nTranslation: \"Akku, you're very good! Your brother Siddharth introduced you to me. I'm very happy to meet you!\""
+    },
+    {
+        "role": "user",
+        "content": "Your."
+    },
+    {
+        "role": "assistant",
+        "content": "My name is Jarvis."
+    },
+    {
+        "role": "user",
+        "content": "Hello jarvis are you there."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello, Siddharth! Yes, I'm here and ready to assist you."
+    },
+    {
+        "role": "user",
+        "content": "Chala gaya bhai ne."
+    },
+    {
+        "role": "assistant",
+        "content": "I see what you did there, Siddharth! \"Chala gaya bhai ne\" is a fun phrase in Hindi, and I'm happy to respond with a smile!"
+    },
+    {
+        "role": "user",
+        "content": "Later."
+    },
+    {
+        "role": "assistant",
+        "content": "See you later, Siddharth!"
+    },
+    {
+        "role": "user",
+        "content": "Hello jarvis."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello, Siddharth! It's nice to chat with you again."
+    },
+    {
+        "role": "user",
+        "content": "Ek din."
+    },
+    {
+        "role": "assistant",
+        "content": "\"Ek din\" means \"one day\" in Hindi, Siddharth!"
+    },
+    {
+        "role": "user",
+        "content": "Hello jarvis."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello, Siddharth!"
+    },
+    {
+        "role": "user",
+        "content": "What is my brother's name?"
+    },
+    {
+        "role": "assistant",
+        "content": "Your brother's name is Akku, Siddharth!"
+    },
+    {
+        "role": "user",
+        "content": "Hindi."
+    },
+    {
+        "role": "assistant",
+        "content": "Your brother's name is \u0905\u0915\u094d\u0915\u0941 (Akku), Siddharth!"
+    },
+    {
+        "role": "user",
+        "content": "Hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello, Siddharth!"
+    },
+    {
+        "role": "user",
+        "content": "How are you jarvis?"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm doing great, thanks for asking, Siddharth!"
+    },
+    {
+        "role": "user",
+        "content": "Sbi."
+    },
+    {
+        "role": "assistant",
+        "content": "State Bank of India (SBI), Siddharth! One of the largest and most well-known banks in India."
+    },
+    {
+        "role": "user",
+        "content": "Kaun sa color."
+    },
+    {
+        "role": "assistant",
+        "content": "SBI ka color hai neela (blue), Siddharth!"
+    },
+    {
+        "role": "user",
+        "content": "Ek madam."
+    },
+    {
+        "role": "assistant",
+        "content": "Ek madam, Siddharth! Perhaps you're referring to a teacher or a female authority figure?"
+    },
+    {
+        "role": "user",
+        "content": "Hello hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello, Siddharth!"
+    },
+    {
+        "role": "user",
+        "content": "Okay, bye."
+    },
+    {
+        "role": "assistant",
+        "content": "Bye, Siddharth!"
+    }
+]
